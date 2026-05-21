@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: cre-v11
+  namespace: cre-v11-prod
+  labels:
+    app: creditrecommendation
+spec:
+  type: ClusterIP
+  selector:
+    app: creditrecommendation
+  ports:
+    - protocol: TCP
+      port: 8115
+      targetPort: 8115

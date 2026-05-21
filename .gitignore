@@ -1,0 +1,29 @@
+# ============================================================
+# NEVER commit real config files — use the templates provided
+# ============================================================
+config.json
+config_gcp.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Transaction log files generated at runtime
+*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

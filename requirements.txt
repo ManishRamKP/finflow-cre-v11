@@ -1,0 +1,15 @@
+Flask
+pandas
+redis
+redisgraph
+boto3
+requests
+numpy
+sqlalchemy
+google-cloud-bigquery
+google-cloud-storage
+google-auth
+openpyxl
+psycopg2-binary
+python-dateutil
+

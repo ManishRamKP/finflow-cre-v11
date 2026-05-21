@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: profintech-cre-v11
+  namespace: profintech-cre-v11-prod
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: profintech-creditrecommendation
+  template:
+    metadata:
+      labels:
+        app: profintech-creditrecommendation
+    spec:
+      containers:
+        - name: back-end
+          image: YOUR_AWS_ACCOUNT_ID.dkr.ecr.YOUR_REGION.amazonaws.com/YOUR_ECR_REPO:latest
+          ports:
+            - containerPort: 8115

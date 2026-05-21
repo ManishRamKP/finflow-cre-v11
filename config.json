@@ -1,0 +1,30 @@
+{
+  "aws": {
+    "aws_access_key_id": "YOUR_AWS_ACCESS_KEY_ID",
+    "aws_secret_access_key": "YOUR_AWS_SECRET_ACCESS_KEY",
+    "region_name": "ap-south-1",
+    "bucket_name": "YOUR_S3_BUCKET_NAME"
+  },
+  "athena": {
+    "s3_output_location": "s3://YOUR_S3_BUCKET_NAME/"
+  },
+  "postgres": {
+    "host": "YOUR_POSTGRES_HOST",
+    "port": "YOUR_POSTGRES_PORT",
+    "db": "postgres",
+    "user": "postgres",
+    "password": "YOUR_POSTGRES_PASSWORD"
+  },
+  "repayment_boosts": {
+    "on_time_repayment": {
+      "iteration_1": 0.05,
+      "iteration_2": 0.1,
+      "iteration_3": 0.15
+    },
+    "revenue_based_boosting": {
+      "turnover_percentage_5": 0.2,
+      "turnover_percentage_10": 0.25,
+      "consecutive_transactions_required": 5
+    }
+  }
+}
