@@ -169,7 +169,7 @@ kubectl apply -f service_prod.yaml
 
 | Setting | Value |
 |---|---|
-| Namespace | `profintech-cre-v11-prod` |
+| Namespace | `cre-v11-prod` |
 | Service type | `ClusterIP` |
 | Port | `8115` |
 
